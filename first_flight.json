@@ -1,0 +1,2562 @@
+[
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:25.308124"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:28.841990"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:30.228530"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:31.698170"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:32.844871"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:34.048746"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-530",
+    "departure": "23:45",
+    "arrival": "03:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 6,881.00",
+    "searchdatetime": "2025-10-18T08:36:35.170439"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1359",
+    "departure": "05:00",
+    "arrival": "07:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,216.00",
+    "searchdatetime": "2025-10-18T08:36:36.974456"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1359",
+    "departure": "05:00",
+    "arrival": "07:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,216.00",
+    "searchdatetime": "2025-10-18T08:36:38.143569"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1359",
+    "departure": "05:00",
+    "arrival": "07:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,216.00",
+    "searchdatetime": "2025-10-18T08:36:39.324530"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1343",
+    "departure": "06:35",
+    "arrival": "09:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,267.00",
+    "searchdatetime": "2025-10-18T08:36:41.196390"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1343",
+    "departure": "06:35",
+    "arrival": "09:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,267.00",
+    "searchdatetime": "2025-10-18T08:36:42.257678"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1343",
+    "departure": "06:35",
+    "arrival": "09:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,267.00",
+    "searchdatetime": "2025-10-18T08:36:43.351373"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1599",
+    "departure": "04:15",
+    "arrival": "07:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,379.00",
+    "searchdatetime": "2025-10-18T08:36:45.071174"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1599",
+    "departure": "04:15",
+    "arrival": "07:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,379.00",
+    "searchdatetime": "2025-10-18T08:36:46.216023"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1599",
+    "departure": "04:15",
+    "arrival": "07:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,379.00",
+    "searchdatetime": "2025-10-18T08:36:47.447599"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2561",
+    "departure": "04:20",
+    "arrival": "06:55",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:49.250961"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2561",
+    "departure": "04:20",
+    "arrival": "06:55",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:50.395071"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2561",
+    "departure": "04:20",
+    "arrival": "06:55",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:51.604378"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2582",
+    "departure": "09:10",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:53.625882"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2582",
+    "departure": "09:10",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:54.704612"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2582",
+    "departure": "09:10",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 7,650.00",
+    "searchdatetime": "2025-10-18T08:36:55.836117"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2021",
+    "departure": "05:30",
+    "arrival": "08:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:36:57.668735"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2021",
+    "departure": "05:30",
+    "arrival": "08:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:36:58.780666"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2021",
+    "departure": "05:30",
+    "arrival": "08:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:36:59.985840"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2368",
+    "departure": "07:00",
+    "arrival": "09:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:01.880464"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2368",
+    "departure": "07:00",
+    "arrival": "09:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:03.015630"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2368",
+    "departure": "07:00",
+    "arrival": "09:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:04.122737"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2186",
+    "departure": "08:00",
+    "arrival": "10:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:05.823002"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2186",
+    "departure": "08:00",
+    "arrival": "10:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:06.952280"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2186",
+    "departure": "08:00",
+    "arrival": "10:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:08.088447"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5256",
+    "departure": "09:15",
+    "arrival": "12:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:09.855330"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5256",
+    "departure": "09:15",
+    "arrival": "12:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:11.021136"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5256",
+    "departure": "09:15",
+    "arrival": "12:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:12.157232"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 175",
+    "departure": "10:35",
+    "arrival": "13:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:13.901624"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 175",
+    "departure": "10:35",
+    "arrival": "13:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:15.031809"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 175",
+    "departure": "10:35",
+    "arrival": "13:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:16.337389"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 869",
+    "departure": "11:45",
+    "arrival": "14:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:18.065971"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 869",
+    "departure": "11:45",
+    "arrival": "14:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:19.186112"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 869",
+    "departure": "11:45",
+    "arrival": "14:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:20.356635"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2381",
+    "departure": "13:05",
+    "arrival": "15:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:22.184933"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2381",
+    "departure": "13:05",
+    "arrival": "15:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:23.364763"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2381",
+    "departure": "13:05",
+    "arrival": "15:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:24.488703"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2328",
+    "departure": "14:15",
+    "arrival": "17:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:26.151689"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2328",
+    "departure": "14:15",
+    "arrival": "17:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:27.288655"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2328",
+    "departure": "14:15",
+    "arrival": "17:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:28.447817"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2174",
+    "departure": "15:15",
+    "arrival": "18:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:30.243537"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2174",
+    "departure": "15:15",
+    "arrival": "18:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:31.364724"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2174",
+    "departure": "15:15",
+    "arrival": "18:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:32.517714"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6039",
+    "departure": "16:35",
+    "arrival": "19:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:34.235328"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6039",
+    "departure": "16:35",
+    "arrival": "19:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:35.403322"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6039",
+    "departure": "16:35",
+    "arrival": "19:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:36.570204"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6034",
+    "departure": "18:00",
+    "arrival": "20:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:38.251268"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6034",
+    "departure": "18:00",
+    "arrival": "20:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:39.363585"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6034",
+    "departure": "18:00",
+    "arrival": "20:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:40.517346"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5267",
+    "departure": "19:15",
+    "arrival": "22:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:42.386544"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5267",
+    "departure": "19:15",
+    "arrival": "22:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:43.669762"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-5267",
+    "departure": "19:15",
+    "arrival": "22:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:44.802399"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2359",
+    "departure": "21:45",
+    "arrival": "00:35 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:46.658339"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2359",
+    "departure": "21:45",
+    "arrival": "00:35 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:47.910602"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2359",
+    "departure": "21:45",
+    "arrival": "00:35 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:49.151450"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2335",
+    "departure": "23:00",
+    "arrival": "02:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:50.970871"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2335",
+    "departure": "23:00",
+    "arrival": "02:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:52.144014"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2335",
+    "departure": "23:00",
+    "arrival": "02:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,750.00",
+    "searchdatetime": "2025-10-18T08:37:53.224257"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 408, 375",
+    "departure": "04:25",
+    "arrival": "09:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:37:54.960722"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 408, 375",
+    "departure": "04:25",
+    "arrival": "09:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:37:56.165605"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 408, 375",
+    "departure": "04:25",
+    "arrival": "09:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:37:57.441405"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6923,2056",
+    "departure": "05:10",
+    "arrival": "10:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:37:59.282835"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6923,2056",
+    "departure": "05:10",
+    "arrival": "10:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:00.586247"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6923,2056",
+    "departure": "05:10",
+    "arrival": "10:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:01.947961"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6178,6281",
+    "departure": "06:30",
+    "arrival": "11:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:04.132516"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6178,6281",
+    "departure": "06:30",
+    "arrival": "11:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:05.380127"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6178,6281",
+    "departure": "06:30",
+    "arrival": "11:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:06.935695"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6583,2708",
+    "departure": "09:50",
+    "arrival": "15:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:09.051075"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6583,2708",
+    "departure": "09:50",
+    "arrival": "15:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:10.252865"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6583,2708",
+    "departure": "09:50",
+    "arrival": "15:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:11.380741"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 904,2387",
+    "departure": "10:45",
+    "arrival": "16:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:13.134038"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 904,2387",
+    "departure": "10:45",
+    "arrival": "16:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:14.309151"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 904,2387",
+    "departure": "10:45",
+    "arrival": "16:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:15.390075"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6404,5287",
+    "departure": "12:35",
+    "arrival": "17:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:17.173029"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6404,5287",
+    "departure": "12:35",
+    "arrival": "17:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:18.298142"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6404,5287",
+    "departure": "12:35",
+    "arrival": "17:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:19.438802"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 331,2401",
+    "departure": "15:10",
+    "arrival": "20:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:21.200397"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 331,2401",
+    "departure": "15:10",
+    "arrival": "20:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:22.361780"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 331,2401",
+    "departure": "15:10",
+    "arrival": "20:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:23.501039"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6743,6752",
+    "departure": "16:25",
+    "arrival": "21:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:25.299177"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6743,6752",
+    "departure": "16:25",
+    "arrival": "21:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:26.583486"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6743,6752",
+    "departure": "16:25",
+    "arrival": "21:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:27.774669"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 356, 613",
+    "departure": "16:55",
+    "arrival": "22:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:29.545453"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 356, 613",
+    "departure": "16:55",
+    "arrival": "22:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:30.801002"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 356, 613",
+    "departure": "16:55",
+    "arrival": "22:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:32.161577"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6168,5008",
+    "departure": "17:25",
+    "arrival": "22:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:34.019738"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6168,5008",
+    "departure": "17:25",
+    "arrival": "22:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:35.153938"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6168,5008",
+    "departure": "17:25",
+    "arrival": "22:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:36.320556"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 747,6972",
+    "departure": "18:05",
+    "arrival": "23:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:38.069291"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 747,6972",
+    "departure": "18:05",
+    "arrival": "23:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:39.204055"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 747,6972",
+    "departure": "18:05",
+    "arrival": "23:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:40.346106"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6875,2409",
+    "departure": "18:45",
+    "arrival": "00:10 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:42.072588"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6875,2409",
+    "departure": "18:45",
+    "arrival": "00:10 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:43.226443"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6875,2409",
+    "departure": "18:45",
+    "arrival": "00:10 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:44.347568"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-312,6031",
+    "departure": "08:55",
+    "arrival": "14:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:46.098350"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-312,6031",
+    "departure": "08:55",
+    "arrival": "14:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:47.251462"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-312,6031",
+    "departure": "08:55",
+    "arrival": "14:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:48.378431"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-116,2418",
+    "departure": "22:35",
+    "arrival": "04:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:50.138502"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-116,2418",
+    "departure": "22:35",
+    "arrival": "04:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:51.234550"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-116,2418",
+    "departure": "22:35",
+    "arrival": "04:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:52.324123"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6017,2166",
+    "departure": "18:30",
+    "arrival": "00:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:54.095511"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6017,2166",
+    "departure": "18:30",
+    "arrival": "00:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:55.368145"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6017,2166",
+    "departure": "18:30",
+    "arrival": "00:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:56.668279"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-575,404",
+    "departure": "05:00",
+    "arrival": "10:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:58.585808"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-575,404",
+    "departure": "05:00",
+    "arrival": "10:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:38:59.948060"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-575,404",
+    "departure": "05:00",
+    "arrival": "10:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:01.250009"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6208,5042",
+    "departure": "12:55",
+    "arrival": "18:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:03.025183"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6208,5042",
+    "departure": "12:55",
+    "arrival": "18:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:04.292939"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6208,5042",
+    "departure": "12:55",
+    "arrival": "18:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:05.476850"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-458,6045",
+    "departure": "23:30",
+    "arrival": "05:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:07.253229"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-458,6045",
+    "departure": "23:30",
+    "arrival": "05:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:08.572932"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-458,6045",
+    "departure": "23:30",
+    "arrival": "05:15 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:09.812575"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 647,6613",
+    "departure": "15:25",
+    "arrival": "21:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:11.826234"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 647,6613",
+    "departure": "15:25",
+    "arrival": "21:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:13.218432"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 647,6613",
+    "departure": "15:25",
+    "arrival": "21:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:14.224987"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 851,2193",
+    "departure": "16:10",
+    "arrival": "22:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:16.228022"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 851,2193",
+    "departure": "16:10",
+    "arrival": "22:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:17.614712"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E- 851,2193",
+    "departure": "16:10",
+    "arrival": "22:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 7,802.00",
+    "searchdatetime": "2025-10-18T08:39:18.884783"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1821,1608",
+    "departure": "06:30",
+    "arrival": "14:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,074.00",
+    "searchdatetime": "2025-10-18T08:39:20.632282"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1821,1608",
+    "departure": "06:30",
+    "arrival": "14:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,074.00",
+    "searchdatetime": "2025-10-18T08:39:21.901179"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1821,1608",
+    "departure": "06:30",
+    "arrival": "14:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,074.00",
+    "searchdatetime": "2025-10-18T08:39:23.290303"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-7285,2512",
+    "departure": "06:30",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:25.046900"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-7285,2512",
+    "departure": "06:30",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:26.199563"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-7285,2512",
+    "departure": "06:30",
+    "arrival": "11:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:27.508028"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 959,2374",
+    "departure": "07:30",
+    "arrival": "12:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:27.947197"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 959,2374",
+    "departure": "07:30",
+    "arrival": "12:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:28.198185"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 959,2374",
+    "departure": "07:30",
+    "arrival": "12:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:28.418893"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6653,6264",
+    "departure": "12:35",
+    "arrival": "18:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:28.724518"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6653,6264",
+    "departure": "12:35",
+    "arrival": "18:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:28.940479"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6653,6264",
+    "departure": "12:35",
+    "arrival": "18:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 8,427.00",
+    "searchdatetime": "2025-10-18T08:39:29.145347"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1137,1621",
+    "departure": "21:30",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:29.460977"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1137,1621",
+    "departure": "21:30",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:29.728561"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1137,1621",
+    "departure": "21:30",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:29.963198"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2661,1621",
+    "departure": "19:25",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:30.396623"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2661,1621",
+    "departure": "19:25",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:30.642692"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2661,1621",
+    "departure": "19:25",
+    "arrival": "08:40 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,837.00",
+    "searchdatetime": "2025-10-18T08:39:30.904169"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1970",
+    "departure": "05:00",
+    "arrival": "07:50",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,849.00",
+    "searchdatetime": "2025-10-18T08:39:31.368037"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1970",
+    "departure": "05:00",
+    "arrival": "07:50",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,849.00",
+    "searchdatetime": "2025-10-18T08:39:31.650405"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1970",
+    "departure": "05:00",
+    "arrival": "07:50",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 8,849.00",
+    "searchdatetime": "2025-10-18T08:39:31.944152"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1974",
+    "departure": "12:50",
+    "arrival": "15:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 9,243.00",
+    "searchdatetime": "2025-10-18T08:39:32.417835"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1974",
+    "departure": "12:50",
+    "arrival": "15:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 9,243.00",
+    "searchdatetime": "2025-10-18T08:39:32.696191"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1974",
+    "departure": "12:50",
+    "arrival": "15:40",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 9,243.00",
+    "searchdatetime": "2025-10-18T08:39:32.957774"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-683,6072",
+    "departure": "19:20",
+    "arrival": "01:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 9,741.00",
+    "searchdatetime": "2025-10-18T08:39:33.409116"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-683,6072",
+    "departure": "19:20",
+    "arrival": "01:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 9,741.00",
+    "searchdatetime": "2025-10-18T08:39:33.731831"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-683,6072",
+    "departure": "19:20",
+    "arrival": "01:00 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 9,741.00",
+    "searchdatetime": "2025-10-18T08:39:33.993328"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1404",
+    "departure": "15:30",
+    "arrival": "18:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,687.00",
+    "searchdatetime": "2025-10-18T08:39:34.401269"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1404",
+    "departure": "15:30",
+    "arrival": "18:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,687.00",
+    "searchdatetime": "2025-10-18T08:39:34.684122"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1404",
+    "departure": "15:30",
+    "arrival": "18:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,687.00",
+    "searchdatetime": "2025-10-18T08:39:34.949412"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6003,6709",
+    "departure": "05:10",
+    "arrival": "10:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,699.00",
+    "searchdatetime": "2025-10-18T08:39:35.462703"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6003,6709",
+    "departure": "05:10",
+    "arrival": "10:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,699.00",
+    "searchdatetime": "2025-10-18T08:39:35.824440"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6003,6709",
+    "departure": "05:10",
+    "arrival": "10:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,699.00",
+    "searchdatetime": "2025-10-18T08:39:36.173448"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2068,1191",
+    "departure": "19:55",
+    "arrival": "09:25 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,701.00",
+    "searchdatetime": "2025-10-18T08:39:36.789460"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2068,1191",
+    "departure": "19:55",
+    "arrival": "09:25 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,701.00",
+    "searchdatetime": "2025-10-18T08:39:37.096798"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2068,1191",
+    "departure": "19:55",
+    "arrival": "09:25 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,701.00",
+    "searchdatetime": "2025-10-18T08:39:37.292929"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2762",
+    "departure": "08:55",
+    "arrival": "17:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:37.871922"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2762",
+    "departure": "08:55",
+    "arrival": "17:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:38.404555"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2762",
+    "departure": "08:55",
+    "arrival": "17:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:38.793070"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2764",
+    "departure": "08:55",
+    "arrival": "23:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:39.186714"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2764",
+    "departure": "08:55",
+    "arrival": "23:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:39.418247"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1231,2764",
+    "departure": "08:55",
+    "arrival": "23:50",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,713.00",
+    "searchdatetime": "2025-10-18T08:39:39.617498"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1086,1203",
+    "departure": "08:00",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,799.00",
+    "searchdatetime": "2025-10-18T08:39:39.948972"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1086,1203",
+    "departure": "08:00",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,799.00",
+    "searchdatetime": "2025-10-18T08:39:40.150815"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1086,1203",
+    "departure": "08:00",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 10,799.00",
+    "searchdatetime": "2025-10-18T08:39:40.418639"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6596,5266",
+    "departure": "15:50",
+    "arrival": "21:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 11,565.00",
+    "searchdatetime": "2025-10-18T08:39:40.784304"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6596,5266",
+    "departure": "15:50",
+    "arrival": "21:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 11,565.00",
+    "searchdatetime": "2025-10-18T08:39:41.033444"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6596,5266",
+    "departure": "15:50",
+    "arrival": "21:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 11,565.00",
+    "searchdatetime": "2025-10-18T08:39:41.283028"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6032, 184",
+    "departure": "07:00",
+    "arrival": "12:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,615.00",
+    "searchdatetime": "2025-10-18T08:39:41.683706"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6032, 184",
+    "departure": "07:00",
+    "arrival": "12:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,615.00",
+    "searchdatetime": "2025-10-18T08:39:41.932788"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6032, 184",
+    "departure": "07:00",
+    "arrival": "12:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,615.00",
+    "searchdatetime": "2025-10-18T08:39:42.162677"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2712,1119",
+    "departure": "09:30",
+    "arrival": "21:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,651.00",
+    "searchdatetime": "2025-10-18T08:39:42.648888"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2712,1119",
+    "departure": "09:30",
+    "arrival": "21:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,651.00",
+    "searchdatetime": "2025-10-18T08:39:42.883854"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2712,1119",
+    "departure": "09:30",
+    "arrival": "21:30",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 12,651.00",
+    "searchdatetime": "2025-10-18T08:39:43.133281"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1871,1511",
+    "departure": "20:15",
+    "arrival": "09:20 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 12,719.00",
+    "searchdatetime": "2025-10-18T08:39:43.529737"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1871,1511",
+    "departure": "20:15",
+    "arrival": "09:20 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 12,719.00",
+    "searchdatetime": "2025-10-18T08:39:43.763091"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1871,1511",
+    "departure": "20:15",
+    "arrival": "09:20 +1 day",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 12,719.00",
+    "searchdatetime": "2025-10-18T08:39:43.976894"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1325,1654",
+    "departure": "05:55",
+    "arrival": "11:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,377.00",
+    "searchdatetime": "2025-10-18T08:39:44.329041"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1325,1654",
+    "departure": "05:55",
+    "arrival": "11:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,377.00",
+    "searchdatetime": "2025-10-18T08:39:44.565450"
+  },
+  {
+    "airline": "Akasa Air",
+    "flight_number": "QP-1325,1654",
+    "departure": "05:55",
+    "arrival": "11:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,377.00",
+    "searchdatetime": "2025-10-18T08:39:44.800095"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,477",
+    "departure": "12:55",
+    "arrival": "14:45 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:45.159979"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,477",
+    "departure": "12:55",
+    "arrival": "14:45 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:45.377058"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,477",
+    "departure": "12:55",
+    "arrival": "14:45 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:45.587113"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,965",
+    "departure": "12:55",
+    "arrival": "16:20 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:45.929146"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,965",
+    "departure": "12:55",
+    "arrival": "16:20 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:46.163030"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-534,965",
+    "departure": "12:55",
+    "arrival": "16:20 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,415.00",
+    "searchdatetime": "2025-10-18T08:39:46.427764"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-531,963",
+    "departure": "19:45",
+    "arrival": "11:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,734.00",
+    "searchdatetime": "2025-10-18T08:39:46.829240"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-531,963",
+    "departure": "19:45",
+    "arrival": "11:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,734.00",
+    "searchdatetime": "2025-10-18T08:39:47.242209"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-531,963",
+    "departure": "19:45",
+    "arrival": "11:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 13,734.00",
+    "searchdatetime": "2025-10-18T08:39:48.056878"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6008,6512",
+    "departure": "18:30",
+    "arrival": "23:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,034.00",
+    "searchdatetime": "2025-10-18T08:39:49.976764"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6008,6512",
+    "departure": "18:30",
+    "arrival": "23:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,034.00",
+    "searchdatetime": "2025-10-18T08:39:51.175725"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6008,6512",
+    "departure": "18:30",
+    "arrival": "23:15",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,034.00",
+    "searchdatetime": "2025-10-18T08:39:52.514891"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2506,1203",
+    "departure": "13:10",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,322.00",
+    "searchdatetime": "2025-10-18T08:39:54.286310"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2506,1203",
+    "departure": "13:10",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,322.00",
+    "searchdatetime": "2025-10-18T08:39:55.511371"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-2506,1203",
+    "departure": "13:10",
+    "arrival": "23:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 14,322.00",
+    "searchdatetime": "2025-10-18T08:39:56.748409"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1131,1624",
+    "departure": "08:20",
+    "arrival": "14:30",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 14,555.00",
+    "searchdatetime": "2025-10-18T08:39:58.651750"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1131,1624",
+    "departure": "08:20",
+    "arrival": "14:30",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 14,555.00",
+    "searchdatetime": "2025-10-18T08:39:59.784788"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1131,1624",
+    "departure": "08:20",
+    "arrival": "14:30",
+    "origin": "BLR",
+    "destination": "HDO",
+    "price": "\u20b9 14,555.00",
+    "searchdatetime": "2025-10-18T08:40:00.924863"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1168,1159",
+    "departure": "18:55",
+    "arrival": "09:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,171.00",
+    "searchdatetime": "2025-10-18T08:40:02.703092"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1168,1159",
+    "departure": "18:55",
+    "arrival": "09:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,171.00",
+    "searchdatetime": "2025-10-18T08:40:03.921541"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1168,1159",
+    "departure": "18:55",
+    "arrival": "09:05 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,171.00",
+    "searchdatetime": "2025-10-18T08:40:05.112345"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6277,6046",
+    "departure": "14:45",
+    "arrival": "20:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,369.00",
+    "searchdatetime": "2025-10-18T08:40:06.930063"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6277,6046",
+    "departure": "14:45",
+    "arrival": "20:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,369.00",
+    "searchdatetime": "2025-10-18T08:40:08.062090"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6277,6046",
+    "departure": "14:45",
+    "arrival": "20:05",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,369.00",
+    "searchdatetime": "2025-10-18T08:40:09.233455"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6779,2209",
+    "departure": "01:00",
+    "arrival": "06:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,865.00",
+    "searchdatetime": "2025-10-18T08:40:11.305413"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6779,2209",
+    "departure": "01:00",
+    "arrival": "06:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,865.00",
+    "searchdatetime": "2025-10-18T08:40:12.427765"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6779,2209",
+    "departure": "01:00",
+    "arrival": "06:40",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 15,865.00",
+    "searchdatetime": "2025-10-18T08:40:13.546250"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1130",
+    "departure": "15:10",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:15.302117"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1130",
+    "departure": "15:10",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:16.372609"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1130",
+    "departure": "15:10",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:17.493604"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1149",
+    "departure": "07:35",
+    "arrival": "14:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:19.299953"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1149",
+    "departure": "07:35",
+    "arrival": "14:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:20.406517"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1149",
+    "departure": "07:35",
+    "arrival": "14:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:21.661785"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1148",
+    "departure": "15:10",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:23.632601"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1148",
+    "departure": "15:10",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:24.915890"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1134,1148",
+    "departure": "15:10",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:26.123983"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1130",
+    "departure": "07:35",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:28.085283"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1130",
+    "departure": "07:35",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:29.339466"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1130",
+    "departure": "07:35",
+    "arrival": "21:25",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:30.439831"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1148",
+    "departure": "07:35",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:32.259520"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1148",
+    "departure": "07:35",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:33.418033"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1215,1148",
+    "departure": "07:35",
+    "arrival": "22:55",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,025.00",
+    "searchdatetime": "2025-10-18T08:40:34.564218"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1200",
+    "departure": "13:25",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:36.556257"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1200",
+    "departure": "13:25",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:37.809110"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1200",
+    "departure": "13:25",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:38.931990"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1114",
+    "departure": "13:25",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:40.621883"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1114",
+    "departure": "13:25",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:41.741560"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1532,1114",
+    "departure": "13:25",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,138.00",
+    "searchdatetime": "2025-10-18T08:40:42.856545"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6801,2074",
+    "departure": "08:25",
+    "arrival": "14:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,209.00",
+    "searchdatetime": "2025-10-18T08:40:44.655579"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6801,2074",
+    "departure": "08:25",
+    "arrival": "14:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,209.00",
+    "searchdatetime": "2025-10-18T08:40:45.801483"
+  },
+  {
+    "airline": "IndiGo",
+    "flight_number": "6E-6801,2074",
+    "departure": "08:25",
+    "arrival": "14:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,209.00",
+    "searchdatetime": "2025-10-18T08:40:46.951671"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1249,1010",
+    "departure": "13:35",
+    "arrival": "20:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,971.00",
+    "searchdatetime": "2025-10-18T08:40:48.788228"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1249,1010",
+    "departure": "13:35",
+    "arrival": "20:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,971.00",
+    "searchdatetime": "2025-10-18T08:40:50.024087"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1249,1010",
+    "departure": "13:35",
+    "arrival": "20:10",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 16,971.00",
+    "searchdatetime": "2025-10-18T08:40:51.218355"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 586,5079",
+    "departure": "06:05",
+    "arrival": "11:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,178.00",
+    "searchdatetime": "2025-10-18T08:40:52.959261"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 586,5079",
+    "departure": "06:05",
+    "arrival": "11:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,178.00",
+    "searchdatetime": "2025-10-18T08:40:54.113763"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 586,5079",
+    "departure": "06:05",
+    "arrival": "11:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,178.00",
+    "searchdatetime": "2025-10-18T08:40:55.238408"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1105",
+    "departure": "06:15",
+    "arrival": "11:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:40:56.966864"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1105",
+    "departure": "06:15",
+    "arrival": "11:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:40:58.090906"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1105",
+    "departure": "06:15",
+    "arrival": "11:35",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:40:59.242456"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1103",
+    "departure": "06:15",
+    "arrival": "15:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:01.122988"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1103",
+    "departure": "06:15",
+    "arrival": "15:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:02.401875"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1103",
+    "departure": "06:15",
+    "arrival": "15:45",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:03.557829"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1200",
+    "departure": "06:15",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:05.317711"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1200",
+    "departure": "06:15",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:06.401057"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1200",
+    "departure": "06:15",
+    "arrival": "19:00",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:07.524567"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1114",
+    "departure": "06:15",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:09.338964"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1114",
+    "departure": "06:15",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:10.435443"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1278,1114",
+    "departure": "06:15",
+    "arrival": "22:20",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 17,922.00",
+    "searchdatetime": "2025-10-18T08:41:11.554569"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1087,1039",
+    "departure": "14:45",
+    "arrival": "01:30 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 26,011.00",
+    "searchdatetime": "2025-10-18T08:41:13.314940"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1087,1039",
+    "departure": "14:45",
+    "arrival": "01:30 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 26,011.00",
+    "searchdatetime": "2025-10-18T08:41:14.487841"
+  },
+  {
+    "airline": "Air India Express",
+    "flight_number": "IX-1087,1039",
+    "departure": "14:45",
+    "arrival": "01:30 +1 day",
+    "origin": "BLR",
+    "destination": "DEL",
+    "price": "\u20b9 26,011.00",
+    "searchdatetime": "2025-10-18T08:41:15.629853"
+  }
+]
