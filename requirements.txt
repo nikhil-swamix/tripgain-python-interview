@@ -1,0 +1,7 @@
+pandas
+playwright
+fastapi
+openai
+python-dotenv
+google-generativeai
+certifi
