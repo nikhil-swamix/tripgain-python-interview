@@ -1,0 +1,212 @@
+[
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-2062",
+    "departure": "20:30",
+    "arrival": "23:20",
+    "price": "\u20b9 7,550.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "SpiceJet",
+    "flight_number": "SG-535",
+    "departure": "16:25",
+    "arrival": "19:20",
+    "price": "\u20b9 7,587.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6401",
+    "departure": "13:00",
+    "arrival": "15:55",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6039",
+    "departure": "14:10",
+    "arrival": "17:10",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 843",
+    "departure": "15:30",
+    "arrival": "18:30",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6725",
+    "departure": "16:50",
+    "arrival": "19:45",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6034",
+    "departure": "18:00",
+    "arrival": "20:55",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 735",
+    "departure": "19:15",
+    "arrival": "22:05",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6788",
+    "departure": "22:05",
+    "arrival": "01:00",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6813",
+    "departure": "23:30",
+    "arrival": "02:25",
+    "price": "\u20b9 7,495.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 807,5164",
+    "departure": "16:45",
+    "arrival": "21:45",
+    "price": "\u20b9 7,645.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 638,2256",
+    "departure": "19:00",
+    "arrival": "23:50",
+    "price": "\u20b9 7,645.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 309,6768",
+    "departure": "18:15",
+    "arrival": "23:45",
+    "price": "\u20b9 10,469.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6465,2109",
+    "departure": "18:00",
+    "arrival": "23:25",
+    "price": "\u20b9 10,486.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 852,6575",
+    "departure": "14:20",
+    "arrival": "19:20",
+    "price": "\u20b9 11,360.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6017,6834",
+    "departure": "18:40",
+    "arrival": "23:55",
+    "price": "\u20b9 11,360.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6283,6045",
+    "departure": "23:25",
+    "arrival": "05:00",
+    "price": "\u20b9 11,360.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 181,2317",
+    "departure": "15:15",
+    "arrival": "20:45",
+    "price": "\u20b9 15,903.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E- 452,6673",
+    "departure": "13:25",
+    "arrival": "18:45",
+    "price": "\u20b9 17,324.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6451,2309",
+    "departure": "17:45",
+    "arrival": "23:15",
+    "price": "\u20b9 18,893.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  },
+  {
+    "airline": "Indigo",
+    "flight_number": "6E-6743,2010",
+    "departure": "16:05",
+    "arrival": "21:05",
+    "price": "\u20b9 20,064.00",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "searchdatetime": "2025-11-08T05:26:05.377406+00:00"
+  }
+]
