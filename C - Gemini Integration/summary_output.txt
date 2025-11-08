@@ -1,0 +1,7 @@
+- Artificial intelligence (AI) enables computational systems to mimic human intelligence, performing tasks like learning, reasoning, perception, and problem-solving to achieve specific goals.
+- AI leverages diverse techniques, including search algorithms, formal logic, probabilistic methods, and especially deep learning with neural networks and generative models (e.g., GPTs).
+- Historically, AI has evolved through cycles of optimism and "AI winters" since its 1956 founding, now experiencing a rapid "boom" that integrates it into vast applications from web search and autonomous vehicles to healthcare and creative content generation.
+- This rapid advancement presents significant ethical and societal challenges, such as data privacy concerns, algorithmic bias, misinformation risks, high energy consumption, potential job displacement, and existential threats, prompting urgent calls for global regulation and safety frameworks.
+
+Insight:
+AI's accelerating capabilities across diverse applications are inextricably linked with escalating ethical, environmental, and existential challenges, demanding proactive governance alongside continued innovation.
