@@ -19,8 +19,8 @@ def get_gemini_model():
 
         genai.configure(api_key=API_KEY)
         
-        # As requested, using Gemini 2.5 Flash
-        # We know this is on your account from our 'list_models' test
+        #  using Gemini 2.5 Flash
+   
         model = genai.GenerativeModel('models/gemini-2.5-flash')
         return model
 
@@ -108,11 +108,9 @@ def get_analysis(model, prompt: str) -> str:
 
 # --- Main Execution ---
 if __name__ == "__main__":
-    # Select the URL to analyze
-    # Wikipedia is the most stable and least likely to have anti-scraping measures.
+
     url_to_analyze = "https://en.wikipedia.org/wiki/Artificial_intelligence"
-    # url_to_analyze = "https://www.bbc.com/news/technology" 
-    # url_to_analyze = "https://edition.cnn.com/business"
+
     
     model = get_gemini_model()
     
