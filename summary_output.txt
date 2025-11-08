@@ -1,0 +1,8 @@
+Summary:
+• AI is defined as computational systems performing human-like cognitive tasks, driven by a field of computer science focused on developing intelligent agents to achieve specific goals.
+• The field has experienced cyclical "AI winters" and booms, with significant acceleration since 2012 due to deep learning and transformer architectures, leading to the current generative AI boom.
+• Core AI research areas encompass reasoning, knowledge representation, planning, decision-making, and machine learning, underpinning diverse applications from web search to autonomous vehicles and creative tools.
+• The rapid progress, especially in generative AI, has intensified ethical concerns, controversies (e.g., deepfakes), and discussions around existential risks, safety, and the need for regulatory policies.
+
+Insight:
+AI has historically integrated so seamlessly into technology that its presence often goes unacknowledged, yet the recent surge in generative AI applications has dramatically shifted perception, foregrounding its ethical complexities and prompting urgent calls for societal governance.
